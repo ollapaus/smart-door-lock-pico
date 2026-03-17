@@ -1,0 +1,18 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE files
+.vscode/
+.idea/
+Thonny/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large Vosk models (don't upload these)
+vosk-model*/
