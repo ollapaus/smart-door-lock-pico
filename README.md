@@ -118,11 +118,7 @@ IoT\_Project/
 
 │── .gitignore
 
-
-
-
-
-
+![15](https://github.com/user-attachments/assets/a8f356d1-a552-4944-b94e-7a691588066d)
 
 \---
 
@@ -163,12 +159,10 @@ IoT\_Project/vosk-model-small-en-us-0.15/
 
 
 \## 📸 Output
+![34](https://github.com/user-attachments/assets/ad06d4ed-1f52-40db-8a14-7e6d5c880a56)
 
 
-
-
-
-\---
+![33](https://github.com/user-attachments/assets/e676d3f6-5ea9-4ee2-af0e-e540b94942f2)
 
 
 
