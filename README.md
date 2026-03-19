@@ -3,7 +3,6 @@
 Smart Door Locking System using Raspberry Pi Pico with Face Detection \& Voice Recognition
 
 
-
  🔐 Smart Door Lock System using Raspberry Pi Pico
 
 📌 Project Overview
